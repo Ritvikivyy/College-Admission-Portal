@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLA University - Admission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="GLA University Logo">
+            <h2>GLA University</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="admission.html">Admission</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+
+            <h1>Student Admission Form</h1>
+
+            <p>Fill in your details to submit an admission enquiry.</p>
+
+            <form id="admissionForm">
+
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName" required>
+
+                <label for="studentEmail">Email Address</label>
+                <input type="email" id="studentEmail" required>
+
+                <label for="studentPhone">Mobile Number</label>
+                <input
+                    type="tel"
+                    id="studentPhone"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <label for="studentDob">Date of Birth</label>
+                <input type="date" id="studentDob" required>
+
+                <label for="studentGender">Gender</label>
+                <select id="studentGender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="studentCourse">Select Course</label>
+                <select id="studentCourse" required>
+                    <option value="">Select Course</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BBA">BBA</option>
+                    <option value="MBA">MBA</option>
+                    <option value="B.Com">B.Com</option>
+                </select>
+
+                <label for="studentQualification">
+                    Previous Qualification
+                </label>
+
+                <select id="studentQualification" required>
+                    <option value="">Select Qualification</option>
+                    <option value="12th">12th Pass</option>
+                    <option value="Graduation">Graduation</option>
+                </select>
+
+                <button type="submit">Submit Application</button>
+
+            </form>
+
+            <p id="admissionMessage"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 GLA University. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
